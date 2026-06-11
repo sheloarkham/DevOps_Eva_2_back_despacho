@@ -20,7 +20,7 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Build Docker image
-        run: docker build -t sheloarkham/tienda-backend-despachos:latest .
+        run: docker build -t sheloarkham/tienda-backend-despachos:latest -f Springboot-API-REST-DESPACHO/dockerfile Springboot-API-REST-DESPACHO/
 
       - name: Push image to DockerHub
         run: docker push sheloarkham/tienda-backend-despachos:latest
